@@ -1,0 +1,408 @@
+/* Reset default Streamlit padding and fix navbar spacing */
+.main .block-container {
+    padding-top: 0rem;
+    padding-bottom: 2rem;
+}
+
+/* Fix for navbar spacing - push content below fixed navbar */
+.stApp {
+    margin-top: 0px;
+}
+
+/* Button styling for navbar */
+.stButton button {
+     background: #1E1E1E !important;  
+    color: white !important;
+    /* border: 2px solid #DC2626 !important;   */
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    padding: 10px 4px !important;
+    transition: all 0.2s ease !important;
+    margin: 1px !important;
+}
+
+.stButton button:hover {
+   background: linear-gradient(135deg, #1E1E1E 0%, #DC2626 100%) !important;
+    color: white !important;
+    border: 2px solid #1E1E1E !important;
+}
+
+/* Dataframe styling */
+.dataframe {
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Header styling */
+h1 {
+    color: #1E1E1E;
+    border-bottom: 2px solid #f1c40f;
+    padding-bottom: 10px;
+}
+
+/* Custom styling for fixed navbar content spacing */
+.navbar-spacer {
+    height: 80px;
+    width: 100%;
+}
+
+/* Custom table styling for paginated tables */
+.custom-table {
+    border-collapse: collapse;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+}
+
+.custom-table th {
+    background-color: #1E1E1E;
+    color: white;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: bold;
+    border: none;
+}
+
+.custom-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.custom-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.custom-table tr:hover {
+    background-color: #e3f2fd;
+    transition: background-color 0.3s ease;
+}
+
+.custom-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Remove Streamlit's default deckgl iframe border */
+iframe {
+    border: none;
+}
+
+/* Style for metric cards in reports */
+[data-testid="metric-container"] {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* center align header */
+h2, h3 {
+    text-align: center;
+}
+
+/* custon divider styling */
+.custom-divider {
+    height: 4px;
+    background: linear-gradient(90deg, black 0%, red 50%, black 100%);
+    border: none;
+    margin: 2rem 0;
+    border-radius: 2px;
+}
+
+/* active navbar button */
+.stButton button[kind="primary"] {
+    background: #f1c40f !important;
+    color: #1E1E1E !important;
+    border: none !important;
+    font-weight: 700 !important;
+}
+
+/* Navigation Cards Styling */
+.nav-card-container {
+    background: white;
+    border: 2px solid #1E1E1E;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    margin: 5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-card-container:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-color: #DC2626;
+}
+
+.nav-card-container.active {
+    background: #1E1E1E;
+    border-color: #DC2626;
+}
+
+.card-icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #1E1E1E;
+}
+
+.nav-card-container.active .card-title {
+    color: white;
+}
+
+.card-description {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.nav-card-container.active .card-description {
+    color: #f0f0f0;
+}
+
+/* Card Button Styling */
+.card-button {
+    width: 100% !important;
+    background: #DC2626 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 5px !important;
+    padding: 8px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+.card-button:hover {
+    background: #B91C1C !important;
+}
+
+/* Hide invisible navigation buttons */
+.stButton button[key^="btn_"] {
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    /* width: 100%; */
+    height: 100%;
+    cursor: pointer;
+}
+
+/* Regular navigation buttons styling */
+.stButton button {
+    background: white !important;
+    color: #1E1E1E !important;
+    border: 2px solid #1E1E1E !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    padding: 10px 4px !important;
+    transition: all 0.2s ease !important;
+    margin: 1px !important;
+}
+
+.stButton button:hover {
+    background: #DC2626 !important;
+    color: white !important;
+    border: 2px solid #DC2626 !important;
+}
+
+.stButton button[kind="primary"] {
+    background: #1E1E1E !important;
+    color: white !important;
+    border: 2px solid #DC2626 !important;
+}
+
+/* ===== LOGIN PAGE STYLES ===== */
+.login-container {
+    background: linear-gradient(135deg, #1E1E1E 0%, #2D2D2D 50%, #1E1E1E 100%);
+    border-radius: 15px;
+    padding: 3rem;
+    margin: 2rem auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid #333;
+    max-width: 500px;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.login-logo {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 1rem;
+    border: 3px solid #FF0000;
+    padding: 5px;
+    background: white;
+}
+
+.login-title {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(90deg, #FFFFFF, #FF0000, #FFFFFF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.login-subtitle {
+    color: #CCCCCC;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+.gradient-line {
+    height: 4px;
+    background: linear-gradient(90deg, #000000, #FF0000, #000000, #FF0000, #000000);
+    border-radius: 2px;
+    margin: 1.5rem 0;
+}
+
+/* Login Form Input Styles */
+.login-input .stTextInput input {
+    background-color: #2D2D2D !important;
+    color: white !important;
+    border: 1px solid #444 !important;
+    border-radius: 8px !important;
+    padding: 12px 15px !important;
+}
+
+.login-input .stTextInput input:focus {
+    border-color: #FF0000 !important;
+    box-shadow: 0 0 0 2px rgba(255, 0, 0, 0.2) !important;
+}
+
+.login-button .stButton button {
+    background: linear-gradient(90deg, #FF0000, #CC0000) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 12px 24px !important;
+    font-weight: bold !important;
+    font-size: 1.1rem !important;
+    transition: all 0.3s ease !important;
+}
+
+.login-button .stButton button:hover {
+    background: linear-gradient(90deg, #CC0000, #990000) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.3) !important;
+}
+
+.credentials-box {
+    background: linear-gradient(135deg, #2D2D2D 0%, #333333 100%);
+    border: 1px solid #444;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+.credential-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #444;
+}
+
+.credential-item:last-child {
+    border-bottom: none;
+}
+
+.role-badge {
+    background: linear-gradient(90deg, #FF0000, #CC0000);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.role-badge.editor {
+    background: linear-gradient(90deg, #0088CC, #006699);
+}
+
+.role-badge.staff {
+    background: linear-gradient(90deg, #00AA00, #008800);
+}
+
+.pulse-animation {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Login Page Specific Styles */
+.login-page-footer {
+    text-align: center;
+    margin-top: 2rem;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* ===== NAVBAR STYLES ===== */
+.navbar-container {
+    top: 80;
+    left: 0;
+    width: 100%;
+    background-color: #1E1E1E;
+    color: white;
+    padding: 12px 30px;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar-logo {
+    height: 50px;
+    width: 50px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.navbar-title {
+    margin: 0;
+    color: #f9f9f9;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #f9f9f9;
+}
+
+.navbar-gradient-line {
+    height: 5px;
+    background: linear-gradient(90deg, #000000, #FF0000, #000000, #FF0000, #000000);
+    margin: 1rem 0;
+    border-radius: 3px;
+}
